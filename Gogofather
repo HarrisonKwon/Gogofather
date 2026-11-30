@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>대부도 아빠 어디가 시즌 6 🌊</title>
+  <!-- 카카오톡 링크 공유 미리보기 설정 -->
+  <meta property="og:title" content="대부도 아빠 어디가 시즌 6 🌊">
+  <meta property="og:description" content="대부도 더조이풀빌라 준비물 · 게시판 · 1/N 정산 플래너">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background-color: #e0f2fe;
+    }
+    iframe {
+      width: 100%;
+      height: 100vh;
+      height: 100dvh; /* 모바일 주소창 높이 변화 대응 */
+      border: none;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <iframe 
+    src="https://script.google.com/macros/s/AKfycbyU-_iVLnq9rrfYN0NB8Pqv9bF9k6vAb4RMOVxq2aDNT_T8jf1tiLoB1ytKGeqH0VUlTQ/exec"
+    allow="camera; microphone; fullscreen">
+  </iframe>
+</body>
+</html>
